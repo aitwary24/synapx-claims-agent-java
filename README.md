@@ -1,4 +1,3 @@
-@"
 # Autonomous Insurance Claims Processing Agent
 
 ## Project Overview
@@ -83,4 +82,3 @@ java -cp target/classes;target/dependency/* com.synapx.claims.Main "C:\Users\DEL
 The application successfully processes FNOL documents, validates required fields, applies routing rules, and generates structured JSON output.
 
 Developed as part of Synapx Junior Software Developer Assignment.
-"@ | Out-File README.md -Encoding UTF8
